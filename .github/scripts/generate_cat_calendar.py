@@ -61,9 +61,8 @@ def render_calendar(levels):
     cell_gap = 3
     cell_step = cell_size + cell_gap
     grid_x = 42
-    grid_y = 58
+    grid_y = 34
     svg_width = max(760, grid_x + week_count * cell_step + 28)
-    svg_height = 178
 
     cells = []
     route_points = []
@@ -86,12 +85,13 @@ def render_calendar(levels):
         month_key = (day.year, day.month)
         if day.day <= 7 and month_key not in labeled_months:
             month_labels.append(
-                f'<text x="{x}" y="48" class="month">{MONTHS_PT[day.month - 1]}</text>'
+                f'<text x="{x}" y="{grid_y - 9}" class="month">{MONTHS_PT[day.month - 1]}</text>'
             )
             labeled_months.add(month_key)
 
     route = "M " + " L ".join(route_points)
     legend_y = grid_y + 7 * cell_step + 12
+    svg_height = legend_y + 22
     legend = []
     legend_x = grid_x + 325
     for level, color in enumerate(LEVEL_COLORS):
@@ -110,8 +110,6 @@ def render_calendar(levels):
   <title id="title">O gatinho e o novelo das contribuições de Lhaíslla</title>
   <desc id="description">Calendário anual de contribuições do GitHub. Um gatinho animado persegue um novelo ao longo dos dias.</desc>
   <rect width="100%" height="100%" rx="16" fill="#0B1020" />
-  <text x="24" y="25" class="heading">MINHAS CONTRIBUIÇÕES</text>
-  <text x="24" y="41" class="subtitle">Histórico do GitHub</text>
   <g font-family="Segoe UI, Arial, sans-serif">
     {''.join(month_labels)}
     {''.join(weekday_labels)}
@@ -136,8 +134,6 @@ def render_calendar(levels):
     <text x="{legend_x + 89}" y="{legend_y + 9}" class="weekday">mais contribuições</text>
   </g>
   <style>
-    .heading {{ fill: #EAF6FF; font-size: 15px; font-weight: 700; letter-spacing: 1.4px; }}
-    .subtitle {{ fill: #B8C7E0; font-size: 11px; }}
     .month {{ fill: #B8C7E0; font-size: 9px; }}
     .weekday {{ fill: #B8C7E0; font-size: 8px; }}
   </style>

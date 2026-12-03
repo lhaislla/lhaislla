@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title description">
   <title id="title">Lhaíslla E. Cavalcanti — perfil de computação</title>
-  <desc id="description">Banner futurista em azul-marinho e ciano, com interface de jogo e um gato em pixel art.</desc>
+  <desc id="description">Banner tecnológico em azul-marinho e ciano com o nome de Lhaíslla E. Cavalcanti.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#070B1F"/>
@@ -13,13 +13,6 @@
     <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
       <path d="M28 0H0V28" fill="none" stroke="#1B3A5B" stroke-width="1"/>
     </pattern>
-    <filter id="glow" x="-20%" y="-30%" width="140%" height="160%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
   </defs>
 
   <rect width="1200" height="270" rx="22" fill="url(#background)"/>
@@ -37,38 +30,11 @@
     <animate attributeName="opacity" values="1;0.15;1" dur="1.2s" repeatCount="indefinite"/>
   </rect>
 
-  <rect x="820" y="35" width="330" height="200" rx="16" fill="#0B1428" stroke="#1E90FF" stroke-opacity="0.7"/>
-  <text x="844" y="63" class="panel-label">CAT.EXE // RUNNING</text>
-  <path d="M844 75H1126" stroke="#1B3A5B" stroke-width="2"/>
-  <path d="M794 95H820V190H794M1150 119H1176V213H1150" fill="none" stroke="#00D9FF" stroke-opacity="0.5" stroke-width="2"/>
-
-  <g fill="#00D9FF">
-    <rect x="960" y="105" width="24" height="24"/>
-    <rect x="1032" y="105" width="24" height="24"/>
-    <rect x="948" y="129" width="120" height="60"/>
-    <rect x="972" y="189" width="72" height="18"/>
-    <rect x="960" y="207" width="24" height="12"/>
-    <rect x="1032" y="207" width="24" height="12"/>
-    <rect x="1068" y="165" width="12" height="12"/>
-    <rect x="1080" y="153" width="12" height="12"/>
-    <rect x="1092" y="141" width="12" height="12"/>
-  </g>
-  <g fill="#0B1428">
-    <rect x="972" y="147" width="12" height="12"/>
-    <rect x="1032" y="147" width="12" height="12"/>
-  </g>
-  <path d="M1002 165L1008 171L1014 165" fill="none" stroke="#B8F4FF" stroke-width="4" stroke-linecap="square"/>
-  <path d="M972 171H936M972 180H942M1044 171H1080M1044 180H1074" fill="none" stroke="#B8C7E0" stroke-width="2"/>
-  <circle cx="882" cy="202" r="13" fill="#00D9FF"/>
-  <path d="M874 201Q882 191 890 204M875 207Q883 197 890 210" fill="none" stroke="#145DA0" stroke-width="2"/>
-  <circle cx="1111" cy="95" r="4" fill="#00D9FF" filter="url(#glow)"/>
-
   <style>
-    .eyebrow,.status,.panel-label { font-family: Orbitron, Consolas, "Courier New", monospace; letter-spacing: 2px; }
+    .eyebrow,.status { font-family: Orbitron, Consolas, "Courier New", monospace; letter-spacing: 2px; }
     .eyebrow { fill: #00D9FF; font-size: 13px; }
     .name { fill: #EAF6FF; font-family: Orbitron, Consolas, "Courier New", monospace; font-size: 38px; font-weight: 700; letter-spacing: 2px; }
     .subtitle { fill: #B8C7E0; font-family: Consolas, "Courier New", monospace; font-size: 14px; letter-spacing: 1px; }
     .status { fill: #7C5CFF; font-size: 12px; }
-    .panel-label { fill: #00D9FF; font-size: 12px; }
   </style>
 </svg>

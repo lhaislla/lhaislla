@@ -118,17 +118,17 @@ def render_calendar(levels):
     {''.join(cells)}
     <g>
       <animateMotion dur="64s" repeatCount="indefinite" path="{route}" begin="-4s" />
-      <circle r="5.5" fill="#FFD166" stroke="#FFF1C2" stroke-width="1" />
+      <circle r="5.5" fill="#00D9FF" stroke="#B8F4FF" stroke-width="1" />
       <path d="M-3 -1 C-1 -5 1 3 3 -2 M-3 2 C-1 -2 1 6 3 1" fill="none" stroke="#145DA0" stroke-width="1" />
     </g>
     <g>
       <animateMotion dur="64s" repeatCount="indefinite" path="{route}" />
-      <g fill="#EAF6FF" stroke="#145DA0" stroke-width="1.2" stroke-linejoin="round">
+      <g fill="#00D9FF" stroke="#145DA0" stroke-width="1.2" stroke-linejoin="round">
         <path d="M-7 -2 L-9 -9 L-3 -5 Q0 -7 3 -5 L9 -9 L7 -2 Q9 5 0 7 Q-9 5 -7 -2Z" />
-        <path d="M-7 -7 L-4 -5 M7 -7 L4 -5" fill="none" stroke="#00D9FF" />
+        <path d="M-7 -7 L-4 -5 M7 -7 L4 -5" fill="none" stroke="#B8F4FF" />
         <circle cx="-3" cy="0" r="0.8" fill="#0B1020" stroke="none" />
         <circle cx="3" cy="0" r="0.8" fill="#0B1020" stroke="none" />
-        <path d="M-1 2 Q0 3 1 2 M-5 2 L-8 1 M-5 4 L-8 4 M5 2 L8 1 M5 4 L8 4" fill="none" stroke="#145DA0" stroke-width="0.7" />
+        <path d="M-1 2 Q0 3 1 2 M-5 2 L-8 1 M-5 4 L-8 4 M5 2 L8 1 M5 4 L8 4" fill="none" stroke="#B8F4FF" stroke-width="0.7" />
       </g>
     </g>
     <text x="{legend_x - 39}" y="{legend_y + 9}" class="weekday">menos</text>

@@ -1,7 +1,7 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:FF6B9A&height=220&section=header&text=Lha%C3%ADslla%20E.%20Cavalcanti&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o%20%7C%20Intelig%C3%AAncia%20Computacional&descAlignY=60&descSize=16" alt="Banner colorido: Lhaíslla E. Cavalcanti" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:070B1F,50:101B3A,100:00D9FF&height=240&section=header&text=Lha%C3%ADslla%20E.%20Cavalcanti&font=Orbitron&fontSize=38&fontColor=EAF6FF&animation=fadeIn&fontAlignY=36&desc=Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o%20%7C%20Intelig%C3%AAncia%20Computacional&descAlignY=60&descSize=15" alt="Banner tecnológico em azul e ciano com Lhaíslla E. Cavalcanti" />
   <br />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=E100FF&center=true&vCenter=true&width=700&lines=Doutoranda+em+Engenharia+da+Computa%C3%A7%C3%A3o+%F0%9F%8E%93;Modelagem+em+Intelig%C3%AAncia+Computacional+%F0%9F%A7%A0;Curiosa+por+dados%2C+ci%C3%AAncia+e+novas+ideias+%F0%9F%90%88" alt="Doutoranda, pesquisadora e curiosa por dados" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Doutoranda+em+Engenharia+da+Computa%C3%A7%C3%A3o+%F0%9F%8E%93;Modelagem+em+Intelig%C3%AAncia+Computacional+%F0%9F%A7%A0;Curiosa+por+dados%2C+ci%C3%AAncia+e+novas+ideias+%F0%9F%90%88" alt="Doutoranda, pesquisadora e curiosa por dados" />
 </div>
 
 <div align="center">
@@ -31,11 +31,11 @@ Quando não estou estudando, provavelmente estou tocando algum instrumento, pass
 
 Na especialização em Ciência de Dados e Analytics, aprendi e pratiquei:
 
-![Séries Temporais](https://img.shields.io/badge/S%C3%A9ries%20Temporais-7F00FF?style=for-the-badge)
-![Clusterização](https://img.shields.io/badge/Clusteriza%C3%A7%C3%A3o-8E44AD?style=for-the-badge)
-![Processamento de Linguagem Natural](https://img.shields.io/badge/Processamento%20de%20Linguagem%20Natural%20(PLN)-E100FF?style=for-the-badge)
-![Aprendizado de Máquina Supervisionado](https://img.shields.io/badge/Aprendizado%20Supervisionado-D850A0?style=for-the-badge)
-![Aprendizado de Máquina Não Supervisionado](https://img.shields.io/badge/Aprendizado%20N%C3%A3o%20Supervisionado-FF6B9A?style=for-the-badge)
+![Séries Temporais](https://img.shields.io/badge/S%C3%A9ries%20Temporais-0D47A1?style=for-the-badge)
+![Clusterização](https://img.shields.io/badge/Clusteriza%C3%A7%C3%A3o-1565C0?style=for-the-badge)
+![Processamento de Linguagem Natural](https://img.shields.io/badge/Processamento%20de%20Linguagem%20Natural%20%28PLN%29-1976D2?style=for-the-badge)
+![Aprendizado de Máquina Supervisionado](https://img.shields.io/badge/Aprendizado%20Supervisionado-0288D1?style=for-the-badge)
+![Aprendizado de Máquina Não Supervisionado](https://img.shields.io/badge/Aprendizado%20N%C3%A3o%20Supervisionado-0097A7?style=for-the-badge)
 ![Apache Hop](https://img.shields.io/badge/Apache%20Hop-F5A623?style=for-the-badge)
 
 ## 💻 Linguagens com que trabalho
@@ -55,8 +55,8 @@ Na especialização em Ciência de Dados e Analytics, aprendi e pratiquei:
 ## 📊 Meu cantinho no GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lhaislla&show_icons=true&theme=radical&hide_title=true&rank_icon=github" alt="Estatísticas do GitHub de Lhaíslla" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lhaislla&layout=compact&theme=radical&langs_count=6" alt="Linguagens mais usadas por Lhaíslla no GitHub" />
+  <img height="165" src="https://raw.githubusercontent.com/lhaislla/lhaislla/output/github-stats.svg" alt="Estatísticas do GitHub de Lhaíslla" />
+  <img height="165" src="https://raw.githubusercontent.com/lhaislla/lhaislla/output/github-top-langs.svg" alt="Linguagens mais usadas por Lhaíslla no GitHub" />
 </div>
 
 ## 🐱 Meu gatinho e o novelo das contribuições

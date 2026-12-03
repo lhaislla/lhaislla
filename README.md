@@ -72,13 +72,13 @@ As linguagens acima aparecem como linguagem principal em repositórios públicos
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-## 📊 Meu cantinho no GitHub
+## 📊 Minhas Estatísticas no GitHub
 <div align="center">
   <img height="165" src="https://raw.githubusercontent.com/lhaislla/lhaislla/output/github-stats.svg" alt="Estatísticas do GitHub de Lhaíslla" />
   <img height="165" src="https://raw.githubusercontent.com/lhaislla/lhaislla/output/github-top-langs.svg" alt="Linguagens mais usadas por Lhaíslla no GitHub" />
 </div>
 
-## 🐱 Meu gatinho e o novelo das contribuições
+## 🐱 Contribuições
 <div align="center">
   <img src="https://raw.githubusercontent.com/lhaislla/lhaislla/output/github-contribution-grid-cat.svg" alt="Animação de um gatinho perseguindo um novelo pelo calendário das minhas contribuições no GitHub" />
 </div>

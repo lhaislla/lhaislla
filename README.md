@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="./profile/header.svg" alt="Banner gamer e tecnológico de Lhaíslla E. Cavalcanti" />
+  <img width="100%" src="./profile/header.svg?v=2" alt="Banner gamer e tecnológico de Lhaíslla E. Cavalcanti" />
   <br />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Doutoranda+em+Engenharia+da+Computa%C3%A7%C3%A3o;Pesquisa+em+Modelagem+de+Intelig%C3%AAncia+Computacional;Ci%C3%AAncia+de+Dados+e+Computa%C3%A7%C3%A3o" alt="Doutoranda e pesquisadora em computação" />
 </div>
@@ -53,7 +53,6 @@ Durante a especialização em Ciência de Dados e Analytics, desenvolvi conhecim
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white)
 ![PL/pgSQL](https://img.shields.io/badge/PL%2FpgSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)

@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="./profile/header.svg?v=2" alt="Banner gamer e tecnológico de Lhaíslla E. Cavalcanti" />
+  <img width="100%" src="./profile/banner.svg" alt="Banner gamer e tecnológico de Lhaíslla E. Cavalcanti" />
   <br />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Doutoranda+em+Engenharia+da+Computa%C3%A7%C3%A3o;Pesquisa+em+Modelagem+de+Intelig%C3%AAncia+Computacional;Ci%C3%AAncia+de+Dados+e+Computa%C3%A7%C3%A3o" alt="Doutoranda e pesquisadora em computação" />
 </div>

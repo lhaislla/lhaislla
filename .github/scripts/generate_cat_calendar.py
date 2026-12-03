@@ -110,8 +110,8 @@ def render_calendar(levels):
   <title id="title">O gatinho e o novelo das contribuições de Lhaíslla</title>
   <desc id="description">Calendário anual de contribuições do GitHub. Um gatinho animado persegue um novelo ao longo dos dias.</desc>
   <rect width="100%" height="100%" rx="16" fill="#0B1020" />
-  <text x="24" y="25" class="heading">PIXEL QUEST: MINHAS CONTRIBUIÇÕES</text>
-  <text x="24" y="41" class="subtitle">Meu gatinho em uma aventura pelo histórico do GitHub</text>
+  <text x="24" y="25" class="heading">MINHAS CONTRIBUIÇÕES</text>
+  <text x="24" y="41" class="subtitle">Histórico do GitHub</text>
   <g font-family="Segoe UI, Arial, sans-serif">
     {''.join(month_labels)}
     {''.join(weekday_labels)}

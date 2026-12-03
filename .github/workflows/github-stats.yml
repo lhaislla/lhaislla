@@ -1,15 +1,16 @@
-name: Generate profile visuals
+name: Atualizar estatísticas e gatinho do perfil
 
 on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   generate:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -26,7 +27,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: "username=lhaislla&show_icons=true&hide_title=true&rank_icon=github&bg_color=0B1020&title_color=00D9FF&text_color=B8C7E0&icon_color=7C5CFF&border_color=1E90FF"
+          options: "username=lhaislla&show_icons=true&hide_title=true&rank_icon=github&bg_color=071324&title_color=00e5ff&text_color=e0f2fe&icon_color=38bdf8&border_color=0ea5e9"
           path: dist/github-stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -34,14 +35,14 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: "username=lhaislla&layout=compact&langs_count=6&bg_color=0B1020&title_color=00D9FF&text_color=B8C7E0&border_color=1E90FF"
+          options: "username=lhaislla&layout=compact&langs_count=6&bg_color=071324&title_color=00e5ff&text_color=e0f2fe&border_color=0ea5e9"
           path: dist/github-top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate cat contribution animation
         run: python .github/scripts/generate_cat_calendar.py --output dist/github-contribution-grid-cat.svg
 
-      - name: Publish cat contribution animation
+      - name: Publish profile SVGs
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

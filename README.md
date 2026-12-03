@@ -51,15 +51,14 @@ Na especialização em Ciência de Dados e Analytics, aprendi e pratiquei:
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
-## 📊 Meu cantinho no GitHub
 
+## 📊 Meu cantinho no GitHub
 <div align="center">
   <img height="165" src="https://raw.githubusercontent.com/lhaislla/lhaislla/output/github-stats.svg" alt="Estatísticas do GitHub de Lhaíslla" />
   <img height="165" src="https://raw.githubusercontent.com/lhaislla/lhaislla/output/github-top-langs.svg" alt="Linguagens mais usadas por Lhaíslla no GitHub" />
 </div>
 
 ## 🐱 Meu gatinho e o novelo das contribuições
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/lhaislla/lhaislla/output/github-contribution-grid-cat.svg" alt="Animação de um gatinho perseguindo um novelo pelo calendário das minhas contribuições no GitHub" />
 </div>
